@@ -1,0 +1,57 @@
+# Licensing & Legal Notice / 授权协议与法律声明
+
+This repository uses a **split licensing model** separating original software tooling from unofficial fan-made lore compilation and AI-assisted visual assets.
+
+本仓库采用**代码与内容分拆授权模式**，将原创自动化工具脚本与非官方同人考据图文明确区隔。
+
+---
+
+## 1. Source Code & Tooling (`scripts/`) — MIT License
+
+Copyright (c) 2026 windsor8890
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the software scripts and associated documentation files inside the `scripts/`
+directory (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, and to permit persons to whom the
+Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## 2. Lore Compilation, Visual Assets & Compiled Releases
+(`chapters/`, `assets/`, `README.md`, `GALLERY.md`, `Cyberpunk-2077-Chronicles.md`, `*.pdf`)
+
+### Non-Commercial Fan Content Notice (CC BY-NC-ND 4.0)
+
+Subject to the underlying intellectual property rights stated below, the original Chinese compilation, structural organization, analytical tables, Mermaid architecture diagrams, and editorial layout created for this project are shared for **non-commercial study, reference, and fan appreciation only**, under the terms of **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)** (<https://creativecommons.org/licenses/by-nc-nd/4.0/>):
+
+- **Attribution (BY)**: Credit this project (`https://github.com/windsor8890/cyberpunk-2077-chronicles`).
+- **NonCommercial (NC)**: Strictly prohibited from commercial use, paid resale (digital or printed books), paywalling, or paid download distribution.
+- **NoDerivatives (ND)**: Do not strip disclaimers/attributions or redistribute modified copies for resale.
+- **Anti-Resale Notice / 防盗卖声明**: 本作品全网完全免费开源，严禁任何个人或机构将其用于付费下载、印刷售卖、店铺引流收费或去署名倒卖。若您通过付费渠道获取本文件，请立即申请退款。
+
+### Unofficial Fan Work Disclaimer & IP Attribution / 非官方同人免责与知识产权归属声明
+
+*This project is an **unofficial, non-commercial fan work** not affiliated with, endorsed by, sponsored by, or approved by **CD PROJEKT S.A. / CD PROJEKT RED** or **R. Talsorian Games**.*
+
+*Cyberpunk 2077*, *Cyberpunk*, *Cyberpunk 2020*, *Cyberpunk RED*, and all related game/tabletop titles, settings, characters, lore concepts, and trademarks are the trademarks and/or copyrighted material of **CD PROJEKT S.A.** and **R. Talsorian Games** respectively, and are referenced here under **CD PROJEKT RED's Fan Content Guidelines** (<https://www.cdprojektred.com/en/fan-content>). No claim of ownership is made over any official intellectual property.
+
+本项目为**非官方、非商业性质的同人考据整理作品**，与 **CD PROJEKT S.A. / CD PROJEKT RED** 及 **R. Talsorian Games** 无任何隶属、合作、授权或背书关系。《赛博朋克2077》及其桌游宇宙相关的名称、角色、设定与商标权利均归各自官方版权方所有。
+
+### AI-Assisted Illustration Disclosure / AI 辅助插画透明声明
+
+All 58 concept illustrations in `assets/images/` were **created with AI-assisted image generation tools** and curated/reviewed by the maintainer for lore fidelity, style consistency, and absence of official trademarks, logos, watermarks, or real-world celebrity likenesses. They are provided solely for non-commercial fan visual presentation and are **not** official artwork from CD PROJEKT RED or R. Talsorian Games.
+
+全书 `assets/images/` 目录下的 **58 幅**概念插画均由 **AI 辅助生成**，并经人工按官方设定风格逐张核验（无官方注册商标/Logo、无水印、无现实明星肖像），仅供非商业同人视觉呈现，并非官方原画。
